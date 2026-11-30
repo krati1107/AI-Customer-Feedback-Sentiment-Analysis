@@ -1,0 +1,14 @@
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+filtered_sentiment_results.csv
+tempCodeRunnerFile.py
+src/tempCodeRunnerFile.py
+
+
+
