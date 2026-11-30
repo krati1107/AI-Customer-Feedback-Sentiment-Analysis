@@ -2,7 +2,7 @@
 
 ## 🚀 Live Demo
 
-[View Live Dashboard](PASTE_YOUR_STREAMLIT_APP_URL_HERE)
+[View Live Dashboard](https://ai-customer-feedback-sentiment-analysis.streamlit.app/)
 
 ## 💻 GitHub Repository
 
