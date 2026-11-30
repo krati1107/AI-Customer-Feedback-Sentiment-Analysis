@@ -1,76 +1,88 @@
 # AI-Powered Customer Feedback Sentiment Analysis
 
-## Project Overview
+## 🚀 Live Demo
 
-Developed an AI-powered customer feedback analysis project to analyse customer reviews and identify Positive, Negative, and Neutral sentiments using Machine Learning.
+[View Live Dashboard](PASTE_YOUR_STREAMLIT_APP_URL_HERE)
 
-The project helps understand customer opinions, monitor feedback patterns, and generate useful business insights through an interactive Streamlit dashboard.
+## 💻 GitHub Repository
 
-## Business Problem
+[View Source Code](https://github.com/krati1107/AI-Customer-Feedback-Sentiment-Analysis)
 
-Businesses receive large amounts of customer feedback. Manually analysing every review takes time.
+---
 
-This project uses Natural Language Processing (NLP) and Machine Learning to automatically classify customer reviews and present sentiment trends through visualizations.
+## 📌 Project Overview
 
-## Technologies Used
+Developed an AI-powered Customer Feedback Sentiment Analysis project using Python and Machine Learning to classify customer reviews into three categories: Positive, Negative, and Neutral.
+
+The project helps analyse customer opinions, identify feedback patterns, and generate useful business insights through an interactive Streamlit dashboard.
+
+## 🎯 Business Problem
+
+Businesses receive large amounts of customer feedback, making manual review analysis time-consuming.
+
+This project uses Natural Language Processing (NLP) and Machine Learning to automatically classify customer reviews and present sentiment trends through interactive visualizations.
+
+## 🛠️ Technologies Used
 
 - Python
-- Pandas
-- NumPy
+- Pandas and NumPy
 - Scikit-learn
+- Natural Language Processing (NLP)
 - TF-IDF Vectorization
 - Logistic Regression
 - Streamlit
 - Plotly
-- Matplotlib
-- Seaborn
-- Excel / CSV
+- Matplotlib and Seaborn
+- Excel and CSV
 
-## Dataset Information
+## 📊 Dataset Information
 
 - Total original records: 45,647
 - Original columns: 23
 - Target variable: Sentiment
 - Sentiment categories: Positive, Negative, Neutral
 
-## Project Workflow
+## ⚙️ Project Workflow
 
-1. Loaded customer review data from Excel and CSV files.
+1. Loaded review data from Excel and CSV files.
 2. Performed data cleaning and preprocessing.
-3. Prepared review text and sentiment labels for Machine Learning.
+3. Prepared review text and sentiment labels for machine learning.
 4. Applied TF-IDF Vectorization to convert text into numerical features.
 5. Trained a Logistic Regression classification model.
 6. Evaluated the model using accuracy, precision, recall, F1-score, and a confusion matrix.
 7. Saved the trained model using Joblib.
-8. Integrated the model into an interactive Streamlit dashboard.
+8. Integrated the trained model into an interactive Streamlit dashboard.
 
-## Machine Learning Model
+## 🤖 Machine Learning Model
 
 - Algorithm: Logistic Regression
 - Text Vectorization: TF-IDF
-- Classification: Multiclass classification
-- Output: Positive, Negative, Neutral
+- Classification: Multiclass Classification
+- Output Classes: Positive, Negative, Neutral
 
-## Dashboard Features
+## 📈 Dashboard Features
 
-- Upload CSV and Excel datasets
-- Automatic sentiment prediction
-- Positive, Negative, and Neutral review counts
-- Sentiment distribution pie chart
-- Sentiment percentage analysis
-- Comparison with existing sentiment labels
-- Category-wise sentiment analysis
-- Customer rating analysis
-- Business insights
-- Filter reviews by sentiment
-- Download filtered review results
+- Upload customer feedback datasets in CSV and Excel formats.
+- Automatically predict sentiment using the trained ML model.
+- Display Positive, Negative, and Neutral review counts.
+- Visualize sentiment distribution using charts.
+- Analyse sentiment percentages.
+- Compare predicted sentiment with existing sentiment labels.
+- Perform category-wise sentiment analysis.
+- Analyse customer ratings.
+- Generate business insights.
+- Filter reviews by sentiment.
+- Download filtered review results as a CSV file.
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 AI-Customer-Feedback-Sentiment-Analysis/
 │
 ├── dataset/
+│   ├── data_dictionary.csv
+│   ├── reviews_dataset.csv
+│   ├── reviews_dataset.json
 │   └── reviews_dataset.xlsx
 │
 ├── src/
@@ -80,25 +92,33 @@ AI-Customer-Feedback-Sentiment-Analysis/
 │   ├── visualize.py
 │   ├── train_model.py
 │   ├── test_model.py
-│   └── prepare_ml_data.py
+│   ├── check_duplicates.py
+│   ├── check_sentiment_labels.py
+│   ├── inspect_reviews.py
+│   ├── prepare_ml_data.py
+│   └── eda_analysis.py
 │
 ├── outputs/
 │   ├── cleaned_reviews.csv
 │   ├── sentiment_results.csv
 │   ├── ml_cleaned_reviews.csv
-│   └── sentiment_model.joblib
+│   ├── sentiment_model.joblib
+│   ├── confusion_matrix.csv
+│   ├── sentiment_distribution.png
+│   └── average_rating.png
 │
 ├── app.py
 ├── requirements.txt
-└── README.md
+├── readme.md
+└── .gitignore
 ```
 
-## How to Run the Project
+## ▶️ How to Run the Project
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/krati1107/AI-Customer-Feedback-Sentiment-Analysis.git
 ```
 
 ### 2. Navigate to the project folder
@@ -107,33 +127,44 @@ git clone YOUR_GITHUB_REPOSITORY_LINK
 cd AI-Customer-Feedback-Sentiment-Analysis
 ```
 
-### 3. Install dependencies
+### 3. Create and activate a virtual environment (Windows)
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+### 4. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Run the Streamlit application
+### 5. Run the Streamlit application
 
 ```bash
 python -m streamlit run app.py
 ```
 
-## Model Evaluation
+## 📉 Model Evaluation
 
-The model was evaluated using a grouped train-test split to prevent identical normalized review texts from appearing in both sets.
+The model was evaluated using a grouped train-test split to prevent identical normalized review texts from appearing in both training and testing sets.
 
-The current test result is approximately 99.92% accuracy on the prepared dataset. This is a preliminary result and requires further validation on independent, real-world customer reviews.
+- Model accuracy: Approximately 99.92% on the prepared dataset.
 
-## Future Improvements
+This is a preliminary result. Further validation using independent, real-world customer reviews is required to assess how well the model generalizes to unseen feedback.
 
-- Improve model generalization using real-world customer reviews.
+## 🔮 Future Improvements
+
+- Improve model generalization using diverse real-world customer reviews.
 - Explore advanced NLP techniques.
-- Add aspect-based sentiment analysis.
+- Implement aspect-based sentiment analysis.
 - Improve dashboard reporting and visualizations.
 
-## Author
+## 👩‍💻 Author
 
-Krati Srivastava
+**Krati Srivastava**
 
 Aspiring Data Analyst | Python | SQL | Power BI | Excel
+
+[GitHub](https://github.com/krati1107) | [LinkedIn](https://linkedin.com/in/krati-shrivastava-analyst)
